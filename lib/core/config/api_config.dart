@@ -12,7 +12,7 @@ class ApiConfig {
   ///   flutter run -d chrome --dart-define=MINIO_URL=https://minio.midominio.com/biblioteca
   static const String minioUrl = String.fromEnvironment(
     'MINIO_URL',
-    defaultValue: 'https://api-minio.yavirac.edu.ec/biblioteca',
+    defaultValue: 'https://api-minio.yavirac.edu.ec/library',
   );
 
   /// Concatena [minioUrl] con una ruta relativa de archivo (ej. `covers/x.png`
