@@ -5,14 +5,14 @@
 class ApiConfig {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://localhost:4000/api',
+    defaultValue: 'https://api-biblioteca.yavirac.edu.ec/api',
   );
 
   /// Dominio/base de archivos en MinIO (portadas y PDFs). Se sobreescribe con:
   ///   flutter run -d chrome --dart-define=MINIO_URL=https://minio.midominio.com/biblioteca
   static const String minioUrl = String.fromEnvironment(
     'MINIO_URL',
-    defaultValue: 'http://localhost:9000/biblioteca',
+    defaultValue: 'https://api-minio.yavirac.edu.ec/biblioteca',
   );
 
   /// Concatena [minioUrl] con una ruta relativa de archivo (ej. `covers/x.png`
