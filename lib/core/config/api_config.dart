@@ -5,7 +5,7 @@
 class ApiConfig {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'https://api-biblioteca.yavirac.edu.ec/api',
+    defaultValue: 'https://api-library.yavirac.edu.ec/api',
   );
 
   /// Dominio/base de archivos en MinIO (portadas y PDFs). Se sobreescribe con:
