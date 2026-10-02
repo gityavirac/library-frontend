@@ -1,16 +1,24 @@
-version: '3.8'
+name: library-frontend
 
 services:
-  biblioteca-web:
+  library-frontend:
     build:
       context: ..
       dockerfile: docker/Dockerfile
-    ports:
-      - "8101:80"
+    container_name: library-frontend
+
     environment:
       - NODE_ENV=production
+
     restart: unless-stopped
-    
+
+    networks:
+      - npm_network
+
+networks:
+  npm_network:
+    external: true
+
   # Opcional: Base de datos PostgreSQL local
   # postgres:
   #   image: postgres:15
